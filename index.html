@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChatKeep — Backup &amp; Search Your AI Chats</title>
+<meta name="description" content="ChatKeep automatically backs up your ChatGPT, Claude and Gemini conversations to your own device — with full-text search and Markdown export. 100% local, no account.">
+<style>
+  :root{--indigo:#4f46e5;--indigo-dark:#4338ca;--text:#1e293b;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc}
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.7 -apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;color:var(--text);background:#fff}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  header{background:linear-gradient(135deg,#312e81 0%,#4f46e5 60%,#6366f1 100%);color:#fff;padding:72px 0 84px}
+  header .wrap{text-align:left}
+  h1{font-size:40px;margin:0 0 14px;letter-spacing:-1px}
+  .logo{font-weight:700} .logo span{color:#c7d2fe}
+  .tagline{font-size:21px;opacity:.92;margin:0 0 8px}
+  .sub{font-size:16px;opacity:.75;margin:0}
+  .cta{display:inline-block;margin-top:30px;background:#fff;color:var(--indigo-dark);font-weight:700;
+       padding:13px 26px;border-radius:10px;text-decoration:none;font-size:16px}
+  .cta:hover{background:#eef2ff}
+  section{padding:56px 0;border-bottom:1px solid var(--line)}
+  section:last-of-type{border-bottom:none}
+  h2{font-size:26px;margin:0 0 24px;letter-spacing:-.4px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .card b{display:block;margin-bottom:6px;font-size:16px}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  .steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .steps li{counter-increment:step;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px 20px 16px 62px;position:relative}
+  .steps li::before{content:counter(step);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;
+       background:var(--indigo);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;font-size:15px}
+  .privacy{background:#0f172a;color:#e2e8f0;border-radius:16px;padding:34px}
+  .privacy h2{color:#fff}
+  .privacy p{color:#cbd5e1;margin:0 0 14px}
+  .privacy .last{margin:0}
+  footer{padding:36px 0;color:var(--muted);font-size:14px}
+  footer a,nav a{color:var(--indigo);text-decoration:none}
+  footer a:hover,nav a:hover{text-decoration:underline}
+  nav{padding:18px 0;border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;gap:22px;font-weight:600;font-size:15px}
+  .note{color:var(--muted);font-size:13.5px;margin-top:26px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <h1 class="logo">Chat<span>Keep</span></h1>
+    <p class="tagline">Never lose an AI conversation again.</p>
+    <p class="sub">Automatic local backup and full-text search for your ChatGPT, Claude &amp; Gemini chats — 100% on your device.</p>
+    <a class="cta" href="https://chromewebstore.google.com/">Install from Chrome Web Store</a>
+  </div>
+</header>
+
+<nav><div class="wrap"><a href="#how">How it works</a><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="https://github.com/solomonerous/chatkeep/issues">Support</a></div></nav>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Install ChatKeep.</strong> No account, no sign-up, nothing to configure.</li>
+      <li><strong>Keep chatting normally.</strong> Every conversation on ChatGPT, Claude and Gemini is saved to your device as you chat.</li>
+      <li><strong>Open your library anytime.</strong> Search every message, read old conversations, export to Markdown.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <div class="grid">
+      <div class="card"><b>Automatic backup</b><p>Conversations are captured as you chat. No clicks, no manual exports, nothing to remember.</p></div>
+      <div class="card"><b>One library, three platforms</b><p>ChatGPT, Claude and Gemini conversations side by side, with platform filters.</p></div>
+      <div class="card"><b>Full-text search</b><p>Find words anywhere inside your messages — not just in conversation titles.</p></div>
+      <div class="card"><b>Clean reader</b><p>Every kept conversation in a comfortable, distraction-free view.</p></div>
+      <div class="card"><b>Markdown &amp; JSON export</b><p>Export a single chat or your entire library in formats you own forever.</p></div>
+      <div class="card"><b>Official import</b><p>Bring in an OpenAI data export (conversations.json) to recover or archive past chats.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy">
+  <div class="wrap">
+    <div class="privacy">
+      <h2>Private by design</h2>
+      <p>ChatKeep has no server, no account system, and no analytics. Your conversations are stored in your browser and never leave your device.</p>
+      <p>The extension contains no network code at all — it is architecturally incapable of uploading your data.</p>
+      <p class="last">Read the full <a style="color:#a5b4fc" href="privacy-policy.html">Privacy Policy</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Why it matters</h2>
+    <div class="grid">
+      <div class="card"><b>Accounts get banned</b><p>AI platforms can deactivate accounts without warning, and there is no export afterwards. A local backup means a ban costs you an account — not your work.</p></div>
+      <div class="card"><b>History is hard to search</b><p>Built-in search matches titles only. ChatKeep indexes every message you have ever kept.</p></div>
+      <div class="card"><b>AI chats are work product</b><p>Prompts, drafts, research and decisions live in these conversations. They deserve the same protection as any other document.</p></div>
+    </div>
+    <p class="note">ChatKeep is an independent product and is not affiliated with OpenAI, Anthropic, or Google.</p>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  © 2026 ChatKeep · <a href="privacy-policy.html">Privacy Policy</a> · <a href="https://github.com/solomonerous/chatkeep/issues">Support</a> · contact: dukimi1403@gmail.com
+</div></footer>
+
+</body>
+</html>
